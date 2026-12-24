@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Six-view depth maps of protein structure: code and records"
+abstract: >-
+  Code and experimental records for the study "To What Extent Does Protein Geometry Alone Encode
+  Information Relevant to Biological Function?". Builds a six-view depth-map representation of
+  protein structure, trains and evaluates it on Gene Ontology cellular-component prediction on the
+  DeepFRI benchmark split and on a grouped, sequence-independent split, and compares its cost with
+  a matched 3D voxel network.
+type: software
+authors:
+  - family-names: "Salimian"
+    given-names: "Ali"
+    affiliation: "School of Computer Science and Digital Technologies, London South Bank University, London, United Kingdom; Consultensor Ltd, London, United Kingdom"
+    email: "salimiaa@lsbu.ac.uk"
+    orcid: "https://orcid.org/0000-0001-7889-8285"
+repository-code: "https://github.com/AliConda/protein-geometry-depth-maps"
+keywords:
+  - protein structure
+  - protein function prediction
+  - Gene Ontology
+  - cellular component
+  - convolutional neural network
+  - depth map
+references:
+  - type: data
+    title: "Protein Dataset for TorchProtein"
+    authors:
+      - family-names: "Zhang"
+        given-names: "Zuobai"
+      - family-names: "Xu"
+        given-names: "Minghao"
+    year: 2022
+    doi: "10.5281/zenodo.6622158"
+# At release, add: version, date-released, doi (Zenodo) and license. The licence is deliberately
+# absent: see LICENSING.md.

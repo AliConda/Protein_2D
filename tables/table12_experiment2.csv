@@ -1,0 +1,15 @@
+experiment,split,set,seed,n_chains,labels_per_chain,fmax,cutoff,frequency_baseline,random_baseline,margin_over_baseline
+2,"Design G grouped",validation,1,2402,6.59,0.28162,0.15,0.2621,0.0403,0.01952
+2,"Design G grouped",validation,2,2402,6.59,0.27882,0.14,0.2621,0.0403,0.01672
+2,"Design G grouped",validation,3,2402,6.59,0.28055,0.11,0.2621,0.0403,0.01845
+2,"Design G grouped",validation,4,2402,6.59,0.28551,0.13,0.2621,0.0403,0.02341
+2,"Design G grouped",validation,5,2402,6.59,0.27292,0.09,0.2621,0.0403,0.01082
+2,"Design G grouped",validation,mean,2402,6.59,0.27988,,0.2621,0.0403,0.01778
+2,"Design G grouped",validation,sd,2402,6.59,0.00460,,,,
+2,"Design G grouped",test,1,2386,6.64,0.29920,0.15,0.2686,0.0407,0.03060
+2,"Design G grouped",test,2,2386,6.64,0.29460,0.13,0.2686,0.0407,0.02600
+2,"Design G grouped",test,3,2386,6.64,0.29389,0.12,0.2686,0.0407,0.02529
+2,"Design G grouped",test,4,2386,6.64,0.29566,0.12,0.2686,0.0407,0.02706
+2,"Design G grouped",test,5,2386,6.64,0.29156,0.09,0.2686,0.0407,0.02296
+2,"Design G grouped",test,mean,2386,6.64,0.29498,,0.2686,0.0407,0.02638
+2,"Design G grouped",test,sd,2386,6.64,0.00280,,,,

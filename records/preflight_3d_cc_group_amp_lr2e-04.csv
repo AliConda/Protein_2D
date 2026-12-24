@@ -1,0 +1,10 @@
+stage,title,result,detail,measured_at
+1,input sanity check,PASS,"input 0: (16, 192, 192, 192, 1) float32, 0.000 to 1.000, finite True; 0 of 16 structures are constant (must be 0); chains: 154L-A, 16PK-A, 1914-A ...; train and valid share 0 chains",2026-12-21 14:23
+2,forward pass,PASS,"output (8, 320), expected (8, 320); values 0.0551 to 0.9384 (sigmoid, so 0 to 1); all finite True; untrained mean 0.5008",2026-12-21 14:23
+3,loss calculation,PASS,"loss 0.77546, finite True; labels are 0.98 % positive, so predicting all-no scores about 0.167 and predicting 0.5 everywhere scores 0.693",2026-12-21 14:23
+4,gradient flow,PASS,"global gradient norm 1.0532e+00; 0 weights get no gradient, 0 get an all-zero one, of 62; 99.7 % of gradient entries are non-zero on average, measured on 4 proteins",2026-12-21 14:23
+5,weight update,PASS,"62 of 62 weight tensors changed after one accumulated update of 4 x 8; largest change 2.012e-04; optimiser stepped 4 time(s), expected 4",2026-12-21 14:23
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.004389, largest 0.013815; 0 of 320 scores are identical for every protein; the average prediction sits 0.22467 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-21 14:23
+6,overfit 100 proteins,PASS,training Fmax after 600 updates: 1.0000 (a sound model reaches above 0.9 on a set this small). ,2026-12-21 14:23
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.047677, largest 0.481498; 0 of 320 scores are identical for every protein; the average prediction sits 0.00030 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-21 14:23
+8,short validation run,PASS,"validation Fmax 0.2899, 0.2956, 0.2778; validation loss 0.05091, 0.05039, 0.05004; spread 0.00126, 0.00337, 0.00285; frequency floor 0.2692",2026-12-21 14:23

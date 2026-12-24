@@ -1,0 +1,8 @@
+training chains,model,train Fmax,updates,source
+8,six depth maps,1.0,300,overfit_2d_vs_3d_cc_8_group_amp_lr0.0001_both.csv
+8,1 A voxel grid,1.0,300,overfit_2d_vs_3d_cc_8_group_amp_lr0.0001_both.csv
+100,six depth maps,1.0,600,sweep_lr_100_u600.csv (1e-4)
+100,1 A voxel grid,0.885,600,"sweep_lr_100_u600.csv (2e-4, still improving)"
+1000,1 A voxel grid,0.2478,3200,voxel3d_cc_group_amp_lr0.0005_ep100_warm350_n1000_seed1
+11300,1 A voxel grid,0.2547,3530,voxel3d_cc_group_amp_lr0.0005_ep10_warm350_seed1
+11300,six depth maps,0.2819,3530,cc_nov3d_run1_group_amp_micro8_lr0.0001_ep10_seed1 (10 epochs; valid Fmax 0.2993)

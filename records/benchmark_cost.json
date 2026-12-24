@@ -1,0 +1,158 @@
+{
+ "storage": {
+  "2d": {
+   "files": 368,
+   "disk_GB": 0.3712,
+   "chains": 36635,
+   "KB_per_chain": 10.1,
+   "builder": "build_depth_maps_192.py"
+  },
+  "3d": {
+   "files": 368,
+   "disk_GB": 0.3372,
+   "chains": 36635,
+   "KB_per_chain": 9.2,
+   "builder": "build_voxels_192.py"
+  }
+ },
+ "inference": {
+  "2d": {
+   "mode": "tf.function (graph)",
+   "weights_count": 34011968,
+   "input_MB_per_protein": 0.885,
+   "read_ms_per_chain": 2.58,
+   "n_chains_loaded": 64,
+   "by_batch": {
+    "1": {
+     "fits": true,
+     "ms_per_batch": 11.7,
+     "ms_per_protein": 11.7,
+     "proteins_per_second": 85.5,
+     "peak_gpu_MB": 239.0,
+     "timed_calls": 20
+    },
+    "8": {
+     "fits": true,
+     "ms_per_batch": 15.21,
+     "ms_per_protein": 1.902,
+     "proteins_per_second": 525.8,
+     "peak_gpu_MB": 347.7,
+     "timed_calls": 20
+    },
+    "32": {
+     "fits": true,
+     "ms_per_batch": 37.37,
+     "ms_per_protein": 1.168,
+     "proteins_per_second": 856.2,
+     "peak_gpu_MB": 747.1,
+     "timed_calls": 20
+    }
+   }
+  },
+  "3d": {
+   "mode": "tf.function (graph)",
+   "weights_count": 33324160,
+   "input_MB_per_protein": 28.312,
+   "read_ms_per_chain": 8.97,
+   "n_chains_loaded": 64,
+   "by_batch": {
+    "1": {
+     "fits": true,
+     "ms_per_batch": 20.78,
+     "ms_per_protein": 20.78,
+     "proteins_per_second": 48.1,
+     "peak_gpu_MB": 607.1,
+     "timed_calls": 20
+    },
+    "8": {
+     "fits": true,
+     "ms_per_batch": 226.59,
+     "ms_per_protein": 28.324,
+     "proteins_per_second": 35.3,
+     "peak_gpu_MB": 5015.5,
+     "timed_calls": 20
+    },
+    "32": {
+     "fits": false,
+     "why": "out of GPU memory"
+    }
+   }
+  }
+ },
+ "training": {
+  "2d": [
+   {
+    "run": "cc_nov3d_run1_group_amp_micro8_lr0.0001_seed1",
+    "epochs": 43,
+    "min_per_epoch": 1.99,
+    "total_hours": 1.43,
+    "gpu_peak_MB": 1938,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.3291,
+    "sec_per_update": 0.337
+   },
+   {
+    "run": "cc_nov3d_run1_group_amp_micro8_lr0.0001_seed2",
+    "epochs": 43,
+    "min_per_epoch": 1.96,
+    "total_hours": 1.4,
+    "gpu_peak_MB": 1850,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.3443,
+    "sec_per_update": 0.332
+   },
+   {
+    "run": "cc_nov3d_run1_group_amp_micro8_lr0.0001_seed3",
+    "epochs": 50,
+    "min_per_epoch": 2.0,
+    "total_hours": 1.67,
+    "gpu_peak_MB": 1981,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.3334,
+    "sec_per_update": 0.339
+   },
+   {
+    "run": "cc_nov3d_run1_group_amp_micro8_lr0.0001_seed4",
+    "epochs": 35,
+    "min_per_epoch": 1.99,
+    "total_hours": 1.16,
+    "gpu_peak_MB": 1976,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.3337,
+    "sec_per_update": 0.338
+   },
+   {
+    "run": "cc_nov3d_run1_group_amp_micro8_lr0.0001_seed5",
+    "epochs": 43,
+    "min_per_epoch": 1.99,
+    "total_hours": 1.43,
+    "gpu_peak_MB": 2022,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.3383,
+    "sec_per_update": 0.338
+   }
+  ],
+  "3d": [
+   {
+    "run": "voxel3d_cc_group_amp_lr0.0005_ep10_warm350_seed1",
+    "epochs": 10,
+    "min_per_epoch": 22.57,
+    "total_hours": 3.76,
+    "gpu_peak_MB": 9535,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.2515,
+    "sec_per_update": 3.825
+   },
+   {
+    "run": "voxel3d_cc_group_amp_lr0.0002_ep10_seed1",
+    "epochs": 10,
+    "min_per_epoch": 22.83,
+    "total_hours": 3.8,
+    "gpu_peak_MB": 9550,
+    "spilled_epochs": 0,
+    "best_valid_fmax": 0.2509,
+    "sec_per_update": 3.869
+   }
+  ]
+ }
+}

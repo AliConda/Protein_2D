@@ -1,0 +1,10 @@
+stage,title,result,detail,measured_at
+1,input sanity check,PASS,"input 0: (16, 192, 192, 2) float32, -1.000 to 0.734, finite True; input 1: (16, 192, 192, 2) float32, -1.000 to 0.672, finite True; input 2: (16, 192, 192, 2) float32, -1.000 to 0.635, finite True; 0 of 16 structures are constant (must be 0); chains: 18GS-A, 1A22-A, 1A4E-A ...; train and valid share 0 chains",2026-12-23 20:57
+2,forward pass,PASS,"output (8, 320), expected (8, 320); values 0.0440 to 0.9667 (sigmoid, so 0 to 1); all finite True; untrained mean 0.4893",2026-12-23 20:57
+3,loss calculation,PASS,"loss 0.82538, finite True; labels are 2.42 % positive, so predicting all-no scores about 0.414 and predicting 0.5 everywhere scores 0.693",2026-12-23 20:57
+4,gradient flow,PASS,"global gradient norm 8.2361e-01; 0 weights get no gradient, 0 get an all-zero one, of 182; 99.7 % of gradient entries are non-zero on average, measured on 8 proteins",2026-12-23 20:57
+5,weight update,PASS,"182 of 182 weight tensors changed after one accumulated update of 4 x 8; largest change 1.006e-04; optimiser stepped 4 time(s), expected 4",2026-12-23 20:57
+6,overfit 100 proteins,PASS,training Fmax after 300 updates: 1.0000 (a sound model reaches above 0.9 on a set this small). ,2026-12-23 20:57
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.002736, largest 0.012822; 0 of 320 scores are identical for every protein; the average prediction sits 0.04452 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-23 20:57
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.091676, largest 0.496299; 0 of 320 scores are identical for every protein; the average prediction sits 0.00021 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-23 20:57
+8,short validation run,PASS,"validation Fmax 0.2629, 0.2676, 0.2645; validation loss 0.08871, 0.08726, 0.08673; spread 0.00067, 0.00086, 0.00102; frequency floor 0.2647 (on this random slice of 2000 train / 300 valid chains)",2026-12-23 21:24

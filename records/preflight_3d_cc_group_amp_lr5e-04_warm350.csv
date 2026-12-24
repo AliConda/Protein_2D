@@ -1,0 +1,6 @@
+stage,title,result,detail,measured_at
+4,gradient flow,PASS,"global gradient norm 1.9807e+00; 0 weights get no gradient, 0 get an all-zero one, of 62; 99.7 % of gradient entries are non-zero on average, measured on 4 proteins",2026-12-21 21:36
+5,weight update,PASS,"62 of 62 weight tensors changed after one accumulated update of 4 x 8; largest change 1.110e-05; optimiser stepped 4 time(s), expected 4",2026-12-21 21:36
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.007966, largest 0.017732; 0 of 320 scores are identical for every protein; the average prediction sits 0.44778 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-21 21:36
+6,overfit 100 proteins,PASS,training Fmax after 600 updates: 1.0000 (a sound model reaches above 0.9 on a set this small). ,2026-12-21 21:36
+7,prediction diversity,PASS,"spread of each score across 64 different proteins: mean 0.046068, largest 0.480033; 0 of 320 scores are identical for every protein; the average prediction sits 0.00055 from the training base rates. A spread near zero means the model is ignoring its input.",2026-12-21 21:36

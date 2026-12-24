@@ -1,0 +1,12 @@
+# Conda environment for Windows with an NVIDIA GPU.
+# The exact CUDA and cuDNN builds of the original machine were not recorded. The versions here are
+# the pair TensorFlow 2.10 documents as tested.
+name: protein-depth
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - cudatoolkit=11.2
+  - cudnn=8.1
+  - pip
+  - pip:
+      - -r requirements.txt

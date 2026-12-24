@@ -1,0 +1,9 @@
+term_name,test_chains,prevalence,average_precision,lift
+ribosome,217,0.064,0.395,0.331
+ribosomal subunit,208,0.061,0.319,0.259
+cytosolic ribosome,147,0.043,0.248,0.205
+ribonucleoprotein complex,425,0.124,0.330,0.205
+large ribosomal subunit,123,0.036,0.236,0.200
+proteasome complex,47,0.014,0.209,0.195
+endopeptidase complex,48,0.014,0.205,0.191
+peptidase complex,54,0.016,0.182,0.166

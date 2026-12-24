@@ -1,0 +1,10 @@
+# Python 3.10. TensorFlow 2.10 is the last release with native Windows GPU support, and the
+# version every result was produced with.
+tensorflow==2.10.*
+# TensorFlow 2.10 cannot be imported with NumPy 2, and pip would otherwise install it.
+numpy>=1.24,<2
+pandas>=2.0,<3
+matplotlib>=3.7
+tqdm>=4.65
+# optional, only for reading mmCIF files in code/projection_protein.py:
+# biopython>=1.81

@@ -1,0 +1,12 @@
+measure,six depth maps,1 A voxel grid,note
+trainable weights,34011968.0,33324160,matched by design
+minutes an epoch (training),1.99,22.7,2D = mean of 5 seeds; 3D = mean of 2 ten-epoch runs
+seconds a weight update,0.337,3.847,effective batch 32 in both
+"peak GPU memory, training (MB)",2022.0,9550,no epoch spilled
+"inference ms a protein, batch 1",11.7,20.78,"graph mode, median of 20 calls"
+"inference ms a protein, batch 8",1.902,28.324,largest batch both models fit
+"inference ms a protein, batch 32",1.168,does not fit,16 GB card
+"inference peak GPU, batch 8 (MB)",347.7,5015.5,
+model input in memory a protein (MB),0.885,28.312,decompressed
+read from disk a chain (ms),2.58,8.97,
+compressed on disk a chain (KB),10.1,9.2,a wash - not reported as an advantage

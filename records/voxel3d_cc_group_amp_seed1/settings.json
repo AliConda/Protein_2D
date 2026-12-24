@@ -1,0 +1,17 @@
+{
+ "seed": 1,
+ "norm": "group",
+ "norm_groups": 32,
+ "amp": true,
+ "micro": 8,
+ "accum": 4,
+ "effective_batch": 32,
+ "lr": 0.001,
+ "max_epochs": 50,
+ "patience": 15,
+ "task": "cc",
+ "n_terms": 320,
+ "labelled_only": true,
+ "weights": 33324160,
+ "voxels": "F:\\Protein Research\\data\\voxels_192"
+}

@@ -1,0 +1,12 @@
+location,term,name,valid_chains,train_frequency,ap_baseline,ap_mean,ap_sd,ap_lift,f1_mean,f1_sd
+nucleus,GO:0005634,nucleus,222,0.17044,0.171,0.2461,0.0186,0.0751,0.3376,0.0092
+cytosol,GO:0005829,cytosol,213,0.16221,0.1641,0.3134,0.022,0.1493,0.3525,0.0058
+ribosome,GO:0005840,ribosome,202,0.14982,0.1556,0.6137,0.0433,0.4581,0.5773,0.0298
+intrinsic component of membrane,GO:0031224,intrinsic component of membrane,192,0.15319,0.1479,0.2814,0.0338,0.1335,0.3634,0.0195
+extracellular region,GO:0005576,extracellular region,181,0.13912,0.1394,0.4066,0.0128,0.2672,0.4219,0.0216
+plasma membrane,GO:0005886,plasma membrane,150,0.11929,0.1156,0.2984,0.0131,0.1828,0.3117,0.0145
+intracellular organelle lumen,GO:0070013,intracellular organelle lumen,102,0.0892,0.0786,0.1409,0.0091,0.0623,0.1905,0.0135
+mitochondrion,GO:0005739,mitochondrion,82,0.06345,0.0632,0.2483,0.0353,0.1851,0.2918,0.0279
+extracellular space,GO:0005615,extracellular space,64,0.04451,0.0493,0.3827,0.0158,0.3334,0.4088,0.0321
+chromosome,GO:0005694,chromosome,40,0.03168,0.0308,0.0692,0.014,0.0384,0.1248,0.0271
+endoplasmic reticulum,GO:0005783,endoplasmic reticulum,18,0.01522,0.0139,0.0601,0.05,0.0462,0.1096,0.0629

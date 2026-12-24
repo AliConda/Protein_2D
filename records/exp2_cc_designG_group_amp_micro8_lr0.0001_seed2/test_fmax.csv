@@ -1,0 +1,4 @@
+set,n_chains,fmax,cutoff
+test_95,0,,
+test_full,2386,0.2946,0.13
+valid_best_epoch,2402,0.27882,0.14

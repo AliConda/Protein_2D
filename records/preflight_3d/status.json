@@ -1,0 +1,18 @@
+{
+ "script": "preflight.py",
+ "model": "3d",
+ "stage": "stage 7: prediction diversity",
+ "epoch": 7,
+ "total_epochs": 9,
+ "lr": 0.0005,
+ "norm": "group",
+ "amp": true,
+ "micro": 8,
+ "effective_batch": 32,
+ "task": "cc",
+ "message": "[PASS] spread of each score across 64 different proteins: mean 0.046068, largest 0.480033; 0 of 320 scores are identical for every protein; the average prediction sits",
+ "level": "info",
+ "updated_at": 1797888993.9781883,
+ "started_at": 1797851351.7836857,
+ "pid": 4052
+}

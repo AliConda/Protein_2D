@@ -1,0 +1,6 @@
+* text=auto
+# The frozen split is checked by SHA-256 when training starts, so git must never change its line
+# endings, on any system.
+experiment2_grouped_split/frozen/** -text
+records/** -text
+*.png binary

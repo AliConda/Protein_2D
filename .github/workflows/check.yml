@@ -1,0 +1,23 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: pip install "numpy>=1.24,<2" "pandas>=2.0,<3" "matplotlib>=3.7"
+      - name: Every script compiles
+        run: python -m compileall -q code experiment2_grouped_split
+      - name: The recorded logs give the published numbers
+        run: python code/check_records.py
+      - name: The figures redraw from the records
+        run: |
+          python code/figures_submission.py --only 2
+          python code/figure_categories.py --dpi 100 --formats png
+          python code/figure_test_result.py --dpi 100 --formats png
+          python code/figure_experiment2.py --dpi 100 --formats png

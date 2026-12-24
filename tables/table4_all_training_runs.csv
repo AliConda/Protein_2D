@@ -1,0 +1,21 @@
+run folder,epochs run,best valid Fmax,best epoch,total minutes,seed,normalisation,mixed precision,learning rate,micro-batch,task,terms,weights,input,settings.json present
+cc_nov3d_run1,50,0.3466,47,65.9,,batch (not recorded),,,,,,,,False
+cc_nov3d_run1_group_amp_micro8_lr0.0001_ep10_seed1,10,0.2993,10,20.1,1,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_group_amp_micro8_lr0.0001_seed1,43,0.3291,27,85.6,1,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_group_amp_micro8_lr0.0001_seed2,43,0.3443,28,84.2,2,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_group_amp_micro8_lr0.0001_seed3,50,0.3334,45,100.0,3,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_group_amp_micro8_lr0.0001_seed4,35,0.3337,20,69.7,4,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_group_amp_micro8_lr0.0001_seed5,43,0.3383,27,85.7,5,group,True,0.0001,8,cc,320,34011968,data/depth_maps_192,True
+cc_nov3d_run1_hydro,24,0.3365,9,44.4,,batch (not recorded),,,,,,,,False
+cc_projection_hydro_run1,45,0.3053,30,113.4,,batch (not recorded),,,,,,,,False
+cc_projection_run1,20,0.2746,5,52.7,,batch (not recorded),,,,,,,,False
+mf_nov3d_run1,33,0.3259,27,97.7,,batch (not recorded),,,,,,,,False
+mf_nov3d_run2_small,8,0.1647,2,19.6,,batch (not recorded),,,,,,,,False
+mf_nov3d_run3_weighted,50,0.3323,48,163.2,,batch (not recorded),,,,,,,,False
+mf_nov3d_run4_scaled,50,0.318,46,162.3,,batch (not recorded),,,,,,,,False
+mf_projection_hydro_run1,5,0.187,4,49.7,,batch (not recorded),,,,,,,,False
+mf_projection_run1,50,0.2646,50,249.0,,batch (not recorded),,,,,,,,False
+voxel3d_cc_group_amp_lr0.0002_ep10_seed1,10,0.2509,3,228.3,1,group,True,0.0002,8,cc,320,33324160,data/voxels_192,True
+voxel3d_cc_group_amp_lr0.0005_ep100_warm350_n1000_seed1,100,0.2632,52,454.3,1,group,True,0.0005,8,cc,320,33324160,data/voxels_192,True
+voxel3d_cc_group_amp_lr0.0005_ep10_warm350_seed1,10,0.2515,8,225.7,1,group,True,0.0005,8,cc,320,33324160,data/voxels_192,True
+voxel3d_cc_group_amp_seed1,31,0.2547,16,656.4,1,group,True,0.001,8,cc,320,33324160,data/voxels_192,True

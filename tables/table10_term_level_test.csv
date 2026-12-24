@@ -1,0 +1,11 @@
+quantity,value
+terms in the cellular-component set,320
+terms with at least one test chain,317
+terms with at least 20 test chains,261
+of those: average precision above the term's own prevalence,259
+of those: above prevalence by more than twice the seed-to-seed sd,143
+median lift over prevalence (terms with >=20 chains),0.0188
+first quartile lift,0.0097
+third quartile lift,0.0402
+worst lift,-0.0005
+best lift (ribosome),0.3310

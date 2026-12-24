@@ -1,0 +1,30 @@
+{
+  "written": "2026-12-23T01:31:13+00:00",
+  "approved_by": "DRY RUN on validation - no approval needed",
+  "split": "valid",
+  "chains": 1298,
+  "labels_per_chain": 5.211,
+  "terms": 320,
+  "fmax_mean": 0.3357,
+  "fmax_sd": 0.00573,
+  "fmax_individual": [
+    0.32916,
+    0.34427,
+    0.33338,
+    0.33366,
+    0.33805
+  ],
+  "validation_mean": 0.3358,
+  "validation_sd": 0.0058,
+  "frequency_fmax": 0.24953,
+  "frequency_cutoff": 0.12,
+  "random_fmax": 0.03234,
+  "random_cutoff": 0.13,
+  "checkpoints": {
+    "1": "a35bd5945efa14a23a9c2a70a8c1236df68b84d44ee440423df4b2c72a58ec71",
+    "2": "df8162c5b8140945c4c50629ded7e150495606921b7013315483d9141fa5e16a",
+    "3": "ecef4006ea990cc7ab915e6eb56c802604eaaa563ed42e5d96a6b707b434c8d7",
+    "4": "9ff2e2d11b1e098afaf6ff5f8cdb88f426326aba573a4f90b39c93a22e388d4c",
+    "5": "4228f4b5571e3e3d8cdbc299ec590a35c63c76339033ea94dd2c6df8ff6326c8"
+  }
+}

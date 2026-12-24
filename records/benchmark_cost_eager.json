@@ -1,0 +1,80 @@
+{
+ "storage": {
+  "2d": {
+   "files": 368,
+   "disk_GB": 0.3712,
+   "chains": 36635,
+   "KB_per_chain": 10.1,
+   "builder": "build_depth_maps_192.py"
+  },
+  "3d": {
+   "files": 368,
+   "disk_GB": 0.3372,
+   "chains": 36635,
+   "KB_per_chain": 9.2,
+   "builder": "build_voxels_192.py"
+  }
+ },
+ "inference": {
+  "2d": {
+   "weights_count": 34011968,
+   "input_MB_per_protein": 0.885,
+   "read_ms_per_chain": 3.05,
+   "n_chains_loaded": 64,
+   "by_batch": {
+    "1": {
+     "fits": true,
+     "ms_per_batch": 144.19,
+     "ms_per_protein": 144.19,
+     "proteins_per_second": 6.9,
+     "peak_gpu_MB": 170.9,
+     "timed_calls": 20
+    },
+    "8": {
+     "fits": true,
+     "ms_per_batch": 142.52,
+     "ms_per_protein": 17.815,
+     "proteins_per_second": 56.1,
+     "peak_gpu_MB": 265.6,
+     "timed_calls": 20
+    },
+    "32": {
+     "fits": true,
+     "ms_per_batch": 140.56,
+     "ms_per_protein": 4.393,
+     "proteins_per_second": 227.7,
+     "peak_gpu_MB": 600.1,
+     "timed_calls": 20
+    }
+   }
+  },
+  "3d": {
+   "weights_count": 33324160,
+   "input_MB_per_protein": 28.312,
+   "read_ms_per_chain": 9.67,
+   "n_chains_loaded": 64,
+   "by_batch": {
+    "1": {
+     "fits": true,
+     "ms_per_batch": 50.33,
+     "ms_per_protein": 50.33,
+     "proteins_per_second": 19.9,
+     "peak_gpu_MB": 846.5,
+     "timed_calls": 20
+    },
+    "8": {
+     "fits": true,
+     "ms_per_batch": 230.45,
+     "ms_per_protein": 28.807,
+     "proteins_per_second": 34.7,
+     "peak_gpu_MB": 6757.4,
+     "timed_calls": 20
+    },
+    "32": {
+     "fits": false,
+     "why": "out of GPU memory"
+    }
+   }
+  }
+ }
+}

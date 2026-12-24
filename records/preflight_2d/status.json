@@ -1,0 +1,18 @@
+{
+ "script": "preflight.py",
+ "model": "2d",
+ "stage": "stage 8: short validation run",
+ "epoch": 8,
+ "total_epochs": 9,
+ "lr": 0.0001,
+ "norm": "group",
+ "amp": true,
+ "micro": 8,
+ "effective_batch": 32,
+ "task": "cc",
+ "message": "[PASS] validation Fmax 0.2629, 0.2676, 0.2645; validation loss 0.08871, 0.08726, 0.08673; spread 0.00067, 0.00086, 0.00102; frequency floor 0.2647 (on this random slic",
+ "level": "info",
+ "updated_at": 1798061063.545744,
+ "started_at": 1797850865.3624513,
+ "pid": 34508
+}
