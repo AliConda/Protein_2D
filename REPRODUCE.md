@@ -30,8 +30,10 @@ set PROTEIN_RESEARCH_ROOT=D:\protein              # Windows
 ## 2. The data
 
 Download `GeneOntology.zip` (1.69 GB, md5 `376be1f088cd1fe720e1eaafb701b5cb`) from
-<https://doi.org/10.5281/zenodo.6622158> and unpack it into `data/raw/GeneOntology/`, giving
-`train/`, `valid/`, `test/`, `nrPDB-GO_annot.tsv`, `nrPDB-GO_sequences.fasta` and the split lists.
+<https://doi.org/10.5281/zenodo.6622158> and unpack it into `data/raw/GeneOntology/`. It holds a `GeneOntology/` folder with the annotation
+file, the sequences, the split lists, and `train.zip`, `valid.zip` and `test.zip`; unpack those
+three in place as well, so that `data/raw/GeneOntology/` ends up with `train/`, `valid/`, `test/`,
+`nrPDB-GO_annot.tsv`, `nrPDB-GO_sequences.fasta`, `nrPDB-GO_test.csv` and the three `.txt` lists.
 
 ## 3. Build the inputs
 
@@ -146,6 +148,24 @@ python code/benchmark_cost.py --cc1 --preprocessing
 python code/benchmark_cost.py --cc1 --inference    # graph mode; --eager reproduces the
 python code/benchmark_cost.py --cc1 --report       # superseded eager figures
 ```
+
+## What this was checked against, 24 December 2026
+
+A clean clone on Linux, with the archive downloaded afresh and its md5 confirmed, rebuilt the maps
+for all 36,635 chains in 13 minutes: 117 chains scaled down, 0 skipped, 0.37 GB, the same counts as
+the original Windows build. Every per-chain quantity in `index.csv` — atom count, the three
+extents, the scale factor, the three eigenvalues, the minimum depth and the split — matched the
+original for all 36,635 chains, and the depth maps themselves were byte-identical in every chunk
+compared. `build_voxels_192.py --one 154L-A_1` reproduced its 15,373 filled voxels exactly.
+`--cc1 --check` gave 29,898 / 3,322 / 3,415 chains and a frequency baseline of 0.2495, and
+`--exp2 --check` gave 11,225 / 2,402 / 2,386 and 0.2620: the published values.
+
+One difference, which affects nothing: **which chunk file a chain is stored in can differ between
+platforms.** Chain files are taken in sorted order, and 233 chain identifiers differ from another
+only in letter case (`3J79-F` and `3J79-f` are different chains), which Windows and Linux order
+differently. 74 chains therefore landed in a different chunk, and 1,247 at a different position
+within one. Every script reaches a chain through `index.csv`, which records where that build put
+it, so nothing downstream sees this; the maps themselves are identical.
 
 ## What is not reproducible as written
 
