@@ -24,7 +24,7 @@ and only headroom over each split's own baseline is comparable between them.
 |---|---:|---|---:|---:|
 | **Experiment 1**, the DeepFRI/GearNet split, validation | 1,298 | 0.3358 ± 0.0058 | 0.2495 | +0.086 |
 | **Experiment 1**, test, scored once under a signed protocol | 3,415 | 0.2785 ± 0.0184 | 0.3177 | −0.039 |
-| **Experiment 2**, grouped split, validation | 2,402 | 0.2799 ± 0.0046 | 0.2621 | +0.018 |
+| **Experiment 2**, grouped split, validation | 2,402 | 0.2799 ± 0.0046 | 0.2620 | +0.018 |
 | **Experiment 2**, test, scored once | 2,386 | 0.2950 ± 0.0028 | 0.2686 | +0.026 |
 
 Experiment 2 rebuilds the split so that no evaluation chain reaches 30% sequence identity to any

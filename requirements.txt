@@ -8,3 +8,6 @@ matplotlib>=3.7
 tqdm>=4.65
 # optional, only for reading mmCIF files in code/projection_protein.py:
 # biopython>=1.81
+# optional, only for code/prepare_submission_figures.py, which converts the rendered figures
+# into the journal's TIFF requirements:
+# pillow>=10.0

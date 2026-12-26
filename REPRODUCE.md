@@ -7,14 +7,18 @@ on Windows. Every command below was used to produce a result in the paper.
 
 ```
 python code/check_records.py              # the paper's numbers, recomputed from records/
-python code/figures_submission.py         # figures 2, 3 and S1-S5 from the recorded logs
-python code/figure_categories.py          # figure 4
-python code/figure_test_result.py         # figure 5
-python code/figure_experiment2.py         # figure 6
+python code/figures_submission.py         # the seeds-and-cost figure, the 3D control, the
+                                          # occupancy grid and the five unsubmitted supporting
+                                          # figures, all from the recorded logs
+python code/figure_categories.py          # the per-location figure
+python code/figure_test_result.py         # the held-out result and its baseline
+python code/figure_experiment2.py         # what survives when relatedness is removed
 ```
 
 These read `records/` and write to `figures/`. Add `--results` to the first two to draw your own
-runs from `results/` instead of the recorded ones.
+runs from `results/` instead of the recorded ones. The file names the scripts write are the
+working names, which differ from the paper's numbering for two figures; `figures/README.md` gives
+the mapping and `code/prepare_submission_figures.py` applies it.
 
 ## 1. Paths
 

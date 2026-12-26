@@ -21,8 +21,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PLOS = {"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8,
-        "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
-        "font.family": "DejaVu Sans", "axes.linewidth": 0.6,
+        "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
+        "font.family": "Liberation Sans", "axes.linewidth": 0.6,
         "xtick.major.width": 0.6, "ytick.major.width": 0.6}
 C2D = "#4a6fa5"
 CBASE = "#b03a2e"
@@ -30,7 +30,7 @@ CBASE = "#b03a2e"
 # (label, experiment, set, fmax, sd, baseline)
 BARS = [("Exp 1\nvalidation", 0.3358, 0.0058, 0.2495),
         ("Exp 1\ntest",       0.27847, 0.01838, 0.31771),
-        ("Exp 2\nvalidation", 0.27988, 0.00460, 0.2621),
+        ("Exp 2\nvalidation", 0.27988, 0.00460, 0.26205),
         ("Exp 2\ntest",       0.29498, 0.00280, 0.2686)]
 # seed 1's training_log.csv, all 18 epochs, verbatim
 EP_TRAIN = [0.35796, 0.34367, 0.34511, 0.35550, 0.35947, 0.37222, 0.33887, 0.32838, 0.35457,
@@ -46,13 +46,13 @@ def panel_a(ax):
     ax.bar(x + 0.19, [b[3] for b in BARS], 0.36, color=CBASE,
            label="frequency baseline of that population")
     for xi, b in zip(x, BARS):
-        ax.text(xi - 0.19, b[1] + b[2] + 0.006, f"{b[1]:.3f}", ha="center", fontsize=6.5)
-        ax.text(xi + 0.19, b[3] + 0.006, f"{b[3]:.3f}", ha="center", fontsize=6.5, color=CBASE)
+        ax.text(xi - 0.19, b[1] + b[2] + 0.006, f"{b[1]:.3f}", ha="center", fontsize=8)
+        ax.text(xi + 0.19, b[3] + 0.006, f"{b[3]:.3f}", ha="center", fontsize=8, color=CBASE)
     ax.set_xticks(x); ax.set_xticklabels([b[0] for b in BARS])
     ax.set_ylabel("protein-centric Fmax"); ax.set_ylim(0, 0.50)
-    ax.legend(loc="upper center", frameon=False, fontsize=6.2, handlelength=1.4)
+    ax.legend(loc="upper center", frameon=False, fontsize=8, handlelength=1.4)
     ax.set_title("A  Each result beside its own baseline", loc="left", fontweight="bold",
-                 fontsize=7.5)
+                 fontsize=8)
 
 
 def panel_b(ax):
@@ -64,11 +64,11 @@ def panel_b(ax):
     for xi, v, b in zip(x, m, BARS):
         off = 0.004 if v > 0 else -0.004
         ax.text(xi, v + b[2] * (1 if v > 0 else -1) + off, f"{v:+.3f}",
-                ha="center", va="bottom" if v > 0 else "top", fontsize=6.5)
+                ha="center", va="bottom" if v > 0 else "top", fontsize=8)
     ax.set_xticks(x); ax.set_xticklabels([b[0] for b in BARS])
     ax.set_ylabel("Fmax minus that population's baseline")
     ax.set_ylim(-0.095, 0.115)
-    ax.set_title("B  Headroom over that baseline", loc="left", fontweight="bold", fontsize=7.5)
+    ax.set_title("B  Headroom over that baseline", loc="left", fontweight="bold", fontsize=8)
 
 
 def panel_c(ax):
@@ -76,13 +76,13 @@ def panel_c(ax):
     ax.plot(ep, EP_TRAIN, "-o", color=C2D, ms=2.5, lw=1.1, label="training Fmax")
     ax.plot(ep, EP_VALID, "-s", color="#777777", ms=2.5, lw=1.1, label="validation Fmax")
     ax.plot([3], [0.28162], "o", mfc="none", mec="black", ms=7, mew=0.9)
-    ax.annotate("best epoch", (3, 0.28162), (5.2, 0.305), fontsize=6.5,
+    ax.annotate("best epoch", (3, 0.28162), (5.2, 0.305), fontsize=8,
                 arrowprops=dict(arrowstyle="-", lw=0.6))
     ax.axhline(0.26205, color=CBASE, ls="--", lw=0.9, label="validation frequency baseline")
     ax.set_xlabel("epoch"); ax.set_ylabel("protein-centric Fmax")
     ax.set_ylim(0.20, 0.56); ax.legend(loc="upper left", frameon=False)
     ax.set_title("C  Exp 2, seed 1: fits, no transfer", loc="left", fontweight="bold",
-                 fontsize=7.5)
+                 fontsize=8)
 
 
 def main(dpi, formats, outdir):

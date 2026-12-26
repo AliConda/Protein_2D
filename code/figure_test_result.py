@@ -16,8 +16,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PLOS = {"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8,
-        "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
-        "font.family": "DejaVu Sans", "axes.linewidth": 0.6,
+        "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
+        "font.family": "Liberation Sans", "axes.linewidth": 0.6,
         "xtick.major.width": 0.6, "ytick.major.width": 0.6}
 C2D = "#4a6fa5"      # the depth-map model, as in every other figure
 CBASE = "#b03a2e"    # baselines, as the voxel control is drawn elsewhere
@@ -47,9 +47,9 @@ def panel_a(ax):
     ax.set_ylabel("protein-centric Fmax")
     ax.set_ylim(0.20, 0.38)
     ax.annotate("+0.086", (0, 0.3358), textcoords="offset points", xytext=(26, -2),
-                fontsize=7, color=C2D)
+                fontsize=8, color=C2D)
     ax.annotate("-0.039", (1, 0.27847), textcoords="offset points", xytext=(26, 6),
-                fontsize=7, color=CBASE)
+                fontsize=8, color=CBASE)
     ax.set_title("A  Model against the frequency baseline\n     measured on the same chains",
                  loc="left")
     ax.legend([plt.Line2D([], [], color=CBASE, lw=1.6),
@@ -63,7 +63,7 @@ def panel_b(ax):
            yerr=[s[3] for s in SUBSETS], capsize=3, error_kw=dict(lw=0.8))
     ax.axhline(TEST["base"], color=CBASE, lw=1.2, ls="--")
     ax.text(len(SUBSETS) - 0.5, TEST["base"] + 0.004, "frequency baseline, full test set 0.3177",
-            fontsize=6.5, color=CBASE, ha="right")
+            fontsize=8, color=CBASE, ha="right")
     ax.set_xticks(x)
     ax.set_xticklabels([f"{s[0]}\nn={s[1]:,}" for s in SUBSETS])
     ax.set_ylabel("test Fmax")
@@ -84,11 +84,11 @@ def panel_c(ax):
     ax.plot(x[3:], [d[3] for d in dn], "o", mfc="none", color=CBASE, ms=4, lw=0)
     ax.plot(x[3:], [d[4] for d in dn], "s", mfc="none", color=C2D, ms=4, lw=0)
     ax.axvline(2.5, color="0.8", lw=0.6, ls=":")
-    ax.text(3.5, 0.3875, "nested subsets of \"8 or more\"", fontsize=6.5, color="0.4",
+    ax.text(3.5, 0.3875, "nested subsets of \"8 or more\"", fontsize=8, color="0.4",
             ha="center")
     for xi, d in zip(x, DENSITY):
         ax.annotate(f"+{d[4]-d[3]:.3f}", (xi, d[4]), textcoords="offset points",
-                    xytext=(0, 6), ha="center", fontsize=6.5, color="0.25")
+                    xytext=(0, 6), ha="center", fontsize=8, color="0.25")
     ax.set_xticks(x)
     ax.set_xticklabels([f"{d[0]}\nn={d[1]}\n{d[2]:.1f} labels" for d in DENSITY])
     ax.set_xlabel("validation chains grouped by number of cellular-component labels")

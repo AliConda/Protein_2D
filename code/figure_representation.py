@@ -38,7 +38,7 @@ TITLES = ["x, from -x", "x, from +x", "y, from -y", "y, from +y", "z, from -z", 
 # PLOS ONE: figures are at most 7.5 in (19.05 cm) wide and 8.75 in tall, 300-600 dpi,
 # with legible text at final size. 8 pt is the smallest PLOS accepts.
 plt.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8,
-                     "xtick.labelsize": 7, "ytick.labelsize": 7, "font.family": "sans-serif",
+                     "xtick.labelsize": 8, "ytick.labelsize": 8, "font.family": "Liberation Sans",
                      "savefig.pad_inches": 0.02})
 
 
@@ -112,7 +112,7 @@ def make(chain="154L-A", dpi=600, formats=("png", "tiff", "pdf")):
             ax.quiver(*tail, *(-v * s * half * 0.30), color=col, linewidth=0.8,
                       arrow_length_ratio=0.35)
         tip = c0 + v * half * 1.45
-        ax.text(*tip, lab, color=col, fontsize=7, ha="center", va="center")
+        ax.text(*tip, lab, color=col, fontsize=8, ha="center", va="center")
     for lim, c in ((ax.set_xlim, c0[0]), (ax.set_ylim, c0[1]), (ax.set_zlim, c0[2])):
         lim(c - half * 1.25, c + half * 1.25)
     ax.set_box_aspect((1, 1, 1)); ax.view_init(elev=16, azim=-58); ax.set_axis_off()
@@ -127,7 +127,7 @@ def make(chain="154L-A", dpi=600, formats=("png", "tiff", "pdf")):
     ins.set_xlim(0, N); ins.set_ylim(0, N); ins.set_zlim(0, N)
     ins.set_box_aspect((1, 1, 1)); ins.view_init(elev=16, azim=-58); ins.set_axis_off()
     ins.text2D(0.5, 0.11, "the same chain in the\nstored 192 \u00c5 box", transform=ins.transAxes,
-               fontsize=6.5, ha="center", va="top")
+               fontsize=8, ha="center", va="top")
 
     # ---- panels B-G: the six depth maps -------------------------------------
     # The rays start at the box wall, so every depth carries the same large stretch of empty
@@ -147,13 +147,13 @@ def make(chain="154L-A", dpi=600, formats=("png", "tiff", "pdf")):
         axes.append(a)
     # scale bar on the first map, same 20 A as panel A
     axes[0].plot([3, 23], [4, 4], color="k", linewidth=1.2)
-    axes[0].text(13, 6, "20 \u00c5", fontsize=6.5, ha="center", va="bottom")
+    axes[0].text(13, 6, "20 \u00c5", fontsize=8, ha="center", va="bottom")
 
     cb = fig.colorbar(im, ax=axes, fraction=0.030, pad=0.015, aspect=28)
-    cb.set_label("depth: empty space before the atom (\u00c5)", fontsize=7)
+    cb.set_label("depth: empty space before the atom (\u00c5)", fontsize=8)
     cb.ax.tick_params(length=2, labelsize=6.5)
     cb.outline.set_linewidth(0.4)
-    fig.text(0.995, 0.015, "white: ray misses", fontsize=6.5, va="bottom", ha="right")
+    fig.text(0.995, 0.015, "white: ray misses", fontsize=8, va="bottom", ha="right")
 
     OUT.mkdir(parents=True, exist_ok=True)
     written = []

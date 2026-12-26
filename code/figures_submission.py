@@ -29,8 +29,8 @@ OUT = FIGURES
 # One style for the whole figure set. PLOS ONE: 7.5 in maximum width, 8 pt text.
 PLOS = {
     "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
-    "font.family": "sans-serif", "axes.linewidth": 0.6,
+    "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
+    "font.family": "Liberation Sans", "axes.linewidth": 0.6,
     "xtick.major.width": 0.6, "ytick.major.width": 0.6,
     "lines.linewidth": 1.2, "lines.markersize": 3.5,
     "legend.frameon": False, "savefig.facecolor": "white",
@@ -67,11 +67,11 @@ def fig2():
         ax = fig.add_subplot(gs[0])
         ax.bar(seeds.seed, seeds.best_valid_fmax, color=C2D, width=0.62)
         ax.axhline(FLOOR_CC, color=FLOOR, lw=0.9, ls="--")
-        ax.text(5.45, FLOOR_CC + 0.004, "frequency floor 0.2495", ha="right", fontsize=6.4,
+        ax.text(5.45, FLOOR_CC + 0.004, "frequency floor 0.2495", ha="right", fontsize=8,
                 color=FLOOR)
         m, sd = seeds.best_valid_fmax.mean(), seeds.best_valid_fmax.std(ddof=1)
         ax.axhline(m, color="#222222", lw=0.8)
-        ax.text(0.55, m + 0.008, f"mean {m:.4f} $\\pm$ {sd:.4f}", fontsize=6.4)
+        ax.text(0.55, m + 0.008, f"mean {m:.4f} $\\pm$ {sd:.4f}", fontsize=8)
         ax.set_xticks(seeds.seed); ax.set_xlabel("seed")
         ax.set_ylabel("validation Fmax"); ax.set_ylim(0, 0.42)
         ax.set_title("A   five seeded runs", loc="left", pad=5); tidy(ax)
@@ -79,7 +79,7 @@ def fig2():
         ax = fig.add_subplot(gs[1])
         ax.scatter(seeds.best_epoch, seeds.best_valid_fmax, color=C2D, zorder=3)
         for _, r in seeds.iterrows():
-            ax.annotate(int(r.seed), (r.best_epoch, r.best_valid_fmax), fontsize=6.2,
+            ax.annotate(int(r.seed), (r.best_epoch, r.best_valid_fmax), fontsize=8,
                         xytext=(3, 2), textcoords="offset points")
         ax.set_xlabel("best epoch"); ax.set_ylabel("validation Fmax")
         ax.set_xlim(10, 52); ax.set_ylim(0.32, 0.35)
@@ -104,7 +104,7 @@ def fig2():
         ax.barh(y + h / 2, [r[1] for r in rows], h, color=C2D, label="six depth maps")
         ax.barh(y - h / 2, [r[2] for r in rows], h, color=C3D, label="1 $\\AA$ voxel grid")
         for i, r in enumerate(rows):
-            ax.text(r[2] * 1.15, i - h / 2, f"{r[2]/r[1]:.1f}$\\times$", va="center", fontsize=6.4)
+            ax.text(r[2] * 1.15, i - h / 2, f"{r[2]/r[1]:.1f}$\\times$", va="center", fontsize=8)
         ax.set_xscale("log"); ax.set_yticks(y); ax.set_yticklabels([r[0] for r in rows])
         ax.set_xlim(0.8, 420)
         ax.legend(loc="upper right", bbox_to_anchor=(1.02, 1.02))
@@ -126,7 +126,7 @@ def fig3():
         ax.plot(n1000.epoch, n1000.valid_loss, color=C3D, ls="--", label="validation")
         ax.axhline(0.0620, color=FLOOR, lw=0.9, ls=":")
         ax.text(52, 0.115, "threshold registered before the run: 0.0620", ha="center",
-                fontsize=6.2, color=FLOOR)
+                fontsize=8, color=FLOOR)
         ax.annotate("", xy=(52, 0.0625), xytext=(52, 0.108),
                     arrowprops=dict(arrowstyle="->", lw=0.5, color=FLOOR))
         ax.set_xlabel("epoch"); ax.set_ylabel("loss")
@@ -137,22 +137,22 @@ def fig3():
         ax.plot(n1000.epoch, n1000.train_fmax, color=C3D, label="training")
         ax.plot(n1000.epoch, n1000.valid_fmax, color=C3D, ls="--", label="validation")
         ax.axhline(0.3408, color=FLOOR, lw=0.9, ls=":")
-        ax.text(100, 0.345, "threshold 0.3408", ha="right", fontsize=6.2, color=FLOOR)
+        ax.text(2, 0.345, "threshold 0.3408", ha="left", fontsize=8, color=FLOOR)
         ax.axhline(0.2408, color=GREY, lw=0.9, ls="--")
-        ax.text(28, 0.178, "this subset's floor 0.2408", ha="center", fontsize=6.2, color=GREY)
-        ax.annotate("", xy=(28, 0.2385), xytext=(28, 0.186),
+        ax.text(14, 0.178, "this subset's floor 0.2408", ha="center", fontsize=8, color=GREY)
+        ax.annotate("", xy=(14, 0.2385), xytext=(14, 0.186),
                     arrowprops=dict(arrowstyle="->", lw=0.5, color=GREY))
         ax.set_xlabel("epoch"); ax.set_ylabel("Fmax"); ax.set_ylim(0.15, 0.40)
         ax.set_title("B   never leaves the base rate", loc="left", pad=5)
-        ax.legend(loc="upper right", bbox_to_anchor=(1.0, 0.86)); tidy(ax)
+        ax.legend(loc="lower right", frameon=False); tidy(ax)
 
         ax = fig.add_subplot(gs[2])
         ax.semilogy(n1000.epoch, n1000.pred_diversity, color=C3D)
         ax.axhline(0.005, color=FLOOR, lw=0.9, ls=":")
-        ax.text(100, 0.0056, "threshold 0.005", ha="right", fontsize=6.2, color=FLOOR)
+        ax.text(100, 0.0056, "threshold 0.005", ha="right", fontsize=8, color=FLOOR)
         ax.axhline(0.0324, color=C2D, lw=0.9)
-        ax.text(52, 0.0205, "depth maps at their best epoch, 0.0324", ha="center",
-                fontsize=6.2, color=C2D)
+        ax.text(2, 0.0205, "depth maps at their best epoch, 0.0324", ha="left",
+                fontsize=8, color=C2D)
         ax.set_xlabel("epoch"); ax.set_ylabel("spread between proteins")
         ax.set_title("C   the diagnostic that matters", loc="left", pad=5); tidy(ax)
     save(fig, "Fig3_3d_control")
@@ -206,7 +206,7 @@ def s2():
                 ax.legend(loc="lower right")
             tidy(ax)
         fig.text(0.5, 0.005, "eight proteins, identical for both models", ha="center",
-                 fontsize=6.4, color="#333333")
+                 fontsize=8, color="#333333")
     save(fig, "S2_Fig_overfit_8_proteins")
 
 
@@ -228,7 +228,7 @@ def s3():
                 ax.plot(d.epoch, d[col], color=c, label=lab2)
             if extra:
                 ax.axhline(extra, color=FLOOR, lw=0.9, ls="--")
-                ax.text(10, extra - 0.013, "floor 0.2495", ha="right", fontsize=6.2, color=FLOOR)
+                ax.text(10, extra - 0.013, "floor 0.2495", ha="right", fontsize=8, color=FLOOR)
             if col == "pred_diversity":
                 ax.set_yscale("log")
             ax.set_xlabel("epoch"); ax.set_ylabel(lab)
@@ -258,12 +258,12 @@ def _curves(folder, name, title, thresholds=None):
         if has("train_fmax"):
             ax.plot(d.epoch, d.train_fmax, color=C3D, label="training")
         ax.axhline(FLOOR_CC, color=FLOOR, lw=0.9, ls="--")
-        ax.text(d.epoch.max(), FLOOR_CC + 0.002, "floor 0.2495", ha="right", fontsize=6.2,
+        ax.text(d.epoch.max(), FLOOR_CC + 0.002, "floor 0.2495", ha="right", fontsize=8,
                 color=FLOOR)
         if thresholds:
             ax.axhline(thresholds, color=FLOOR, lw=0.9, ls=":")
             ax.text(d.epoch.max(), thresholds + 0.002, f"threshold {thresholds}", ha="right",
-                    fontsize=6.2, color=FLOOR)
+                    fontsize=8, color=FLOOR)
         ax.set_xlabel("epoch"); ax.set_ylabel("Fmax")
         ax.legend(loc="lower left"); tidy(ax)
         ax.set_title("B   Fmax", loc="left", pad=5)
@@ -271,7 +271,7 @@ def _curves(folder, name, title, thresholds=None):
             ax = fig.add_subplot(gs[2])
             ax.semilogy(d.epoch, d.pred_diversity, color=C3D)
             ax.axhline(0.005, color=FLOOR, lw=0.9, ls=":")
-            ax.text(d.epoch.max(), 0.0054, "threshold 0.005", ha="right", fontsize=6.2,
+            ax.text(d.epoch.max(), 0.0054, "threshold 0.005", ha="right", fontsize=8,
                     color=FLOOR)
             ax.set_xlabel("epoch"); ax.set_ylabel("spread between proteins"); tidy(ax)
             ax.set_title("C   prediction spread", loc="left", pad=5)
@@ -309,7 +309,7 @@ def s6():
             ax.set_title(f"{'ABC'[k]}   {lab}", loc="left", pad=4)
         fig.text(0.5, 0.02, f"chain {chain}: summed occupancy of the 192$^3$ grid, "
                             f"{int(g.sum()):,} filled voxels ({100*g.mean():.3f}% of the box)",
-                 ha="center", fontsize=6.4, color="#333333")
+                 ha="center", fontsize=8, color="#333333")
     save(fig, "S6_Fig_voxel_grid")
 
 

@@ -31,8 +31,8 @@ MIN_CHAINS = 20
 
 PLOS = {
     "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
-    "font.family": "sans-serif", "axes.linewidth": 0.6,
+    "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8,
+    "font.family": "Liberation Sans", "axes.linewidth": 0.6,
     "xtick.major.width": 0.6, "ytick.major.width": 0.6,
     "savefig.facecolor": "white",
 }
@@ -71,7 +71,7 @@ def draw(dpi=600, formats=("png", "tiff", "pdf")):
         ax.scatter(base, list(y), marker="|", s=60, color=BASE, zorder=3, lw=1.1)
         ax.set_yticks(list(y))
         ax.set_yticklabels([f"{r['name']}  ({r['valid_chains']})" for r in rows],
-                           fontsize=6.8)
+                           fontsize=8)
         ax.set_xlabel("average precision")
         ax.set_xlim(0, max(a + s for a, s in zip(ap, sd)) * 1.12)
         ax.set_title("A   the locations asked about", loc="left", pad=6)
@@ -79,7 +79,7 @@ def draw(dpi=600, formats=("png", "tiff", "pdf")):
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         ax.text(0.98, 0.04, "red tick: frequency baseline\nbars: mean of 5 seeds, sd",
-                transform=ax.transAxes, ha="right", va="bottom", fontsize=6.3,
+                transform=ax.transAxes, ha="right", va="bottom", fontsize=8,
                 color="#333333")
 
         # ---- panel B: every term with enough chains to judge ----
@@ -107,15 +107,15 @@ def draw(dpi=600, formats=("png", "tiff", "pdf")):
             if len(name) > 24:
                 name = name[:23] + "\u2026"
             ax2.annotate(name, xy=(lifts[i], i), xytext=(xtext, ys),
-                         fontsize=6.3, color="#222222", va="center",
+                         fontsize=8, color="#222222", va="center",
                          arrowprops=dict(arrowstyle="-", lw=0.4,
                                          color="#9a9a9a",
                                          shrinkA=1, shrinkB=1))
-        ax2.set_xlim(0, max(lifts) * 2.30)
+        ax2.set_xlim(0, max(lifts) * 2.75)
         ax2.text(0.52, 0.44,
                  "all %d score above\ntheir own baseline" % len(terms),
                  transform=ax2.transAxes, ha="left", va="center",
-                 fontsize=6.3, color="#333333")
+                 fontsize=8, color="#333333")
 
     OUTDIR.mkdir(parents=True, exist_ok=True)
     stem = OUTDIR / "Fig4_per_location"
