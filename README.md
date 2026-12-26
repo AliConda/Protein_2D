@@ -106,8 +106,8 @@ Communications* 12:3168, 2021) and distributed with GearNet (arXiv:2203.06125). 
 than this repository for the data.
 
 **The code is released under the MIT Licence** ([`LICENSE`](LICENSE)); **the paper is CC BY 4.0**,
-the licence PLOS ONE publishes under. The figures and tables here are the paper's own, so they go
-with the paper, as do the documentation and the experimental records. Files that list benchmark
-chain identifiers, term names or label counts are derived from the benchmark above and keep its
-terms. [LICENSING.md](LICENSING.md) sets this out material by material; authorship and citation
-are in [CITATION.cff](CITATION.cff).
+the licence PLOS ONE publishes under, and the figures and tables here are the paper's own, so they
+go with the paper. No licence has been stated yet for the written documentation and the
+experimental records. Files that list benchmark chain identifiers, term names or label counts are
+derived from the benchmark above and keep its terms. [LICENSING.md](LICENSING.md) sets this out
+material by material; authorship and citation are in [CITATION.cff](CITATION.cff).
