@@ -121,11 +121,15 @@ than this repository for the data.
 
 **The code is released under the MIT Licence** ([`LICENSE`](LICENSE)); **the paper is CC BY 4.0**,
 the licence PLOS ONE publishes under, and the figures and tables here are the paper's own, so they
-go with the paper. No licence has been stated yet for the written documentation and the
-experimental records. Files that list benchmark chain identifiers, term names or label counts are
+go with the paper. The written documentation and the experimental records are CC BY 4.0 too, as
+deposited on Zenodo. Files that list benchmark chain identifiers, term names or label counts are
 derived from the benchmark above and keep its terms. [LICENSING.md](LICENSING.md) sets this out
 material by material; authorship and citation are in [CITATION.cff](CITATION.cff).
 
-A snapshot of this repository is deposited on Zenodo under the reserved DOI
-`10.5281/zenodo.25660503`. The DOI is registered when that record is published and does not
-resolve before then; `CITATION.cff` carries it with the same caveat.
+A snapshot of this repository is archived on Zenodo:
+[doi:10.5281/zenodo.25660503](https://doi.org/10.5281/zenodo.25660503), published 26 December
+2026, CC BY 4.0 with the code under MIT. That record holds `Protein_2D-main.zip`, which is
+commit `a3894ac` of this repository, together with the per-protein predictions of both held-out
+evaluations. To cite every version at once, use the concept DOI
+[doi:10.5281/zenodo.25660502](https://doi.org/10.5281/zenodo.25660502), which always resolves to
+the latest. Later commits here are not in that record unless a new version is deposited.

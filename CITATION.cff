@@ -15,12 +15,15 @@ authors:
     email: "salimiaa@lsbu.ac.uk"
     orcid: "https://orcid.org/0000-0001-7889-8285"
 repository-code: "https://github.com/AliConda/Protein_2D"
-# Reserved on Zenodo for the archived snapshot of this repository. It is registered when that
-# record is published, and does not resolve before then.
+# Published on Zenodo on 26 December 2026. The first is this version, archiving commit a3894ac;
+# the second is the concept DOI, which always resolves to the latest version.
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25660503"
-    description: "Zenodo archive of this repository (DOI reserved; resolves once the record is published)."
+    description: "Zenodo archive of this repository, version v1, archiving commit a3894ac."
+  - type: doi
+    value: "10.5281/zenodo.25660502"
+    description: "Zenodo concept DOI for all versions of this archive."
 license: MIT
 keywords:
   - protein structure

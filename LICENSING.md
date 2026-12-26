@@ -5,24 +5,26 @@ the licence PLOS ONE publishes under, so the figures and tables in this reposito
 paper's own, go with the paper rather than with the code. CC BY is not a software licence, which
 is why the two are separate.
 
-Those two are what has been decided. **For the written documentation and the experimental records
-here, and for the data and model weights to be deposited, no licence has been stated yet**, and
-none is proposed here. The benchmark material keeps its own terms whatever is decided.
+The written documentation and the experimental records are **CC BY 4.0** as well, settled on
+26 December 2026 by the Zenodo deposit, which is published under that licence with the code under
+MIT: [doi:10.5281/zenodo.25660503](https://doi.org/10.5281/zenodo.25660503). No model weights were
+deposited and none have stated terms. The benchmark material keeps its own terms throughout.
 
 | material | terms |
 |---|---|
 | the research code: `code/`, `experiment2_grouped_split/*.py` and the workflow | **MIT**, full text in [`LICENSE`](LICENSE), `Copyright (c) 2026 Ali Salimian` |
 | the paper's figures and tables, as published with it: `figures/`, `tables/` | **CC BY 4.0**, with the paper |
-| the written documentation and the experimental records: `docs/`, `records/`, and the Markdown files at the top of the repository | **no licence stated yet** |
-| the data and model weights to be deposited alongside the paper, which are not in this repository | **no licence stated yet**; to be settled before the deposit is made |
+| the written documentation and the experimental records: `docs/`, `records/`, and the Markdown files at the top of the repository | **CC BY 4.0**, as deposited on Zenodo on 26 December 2026 |
+| the per-protein predictions of the two held-out evaluations, which are in the Zenodo record and not here | **CC BY 4.0**, in that record |
+| the trained model weights | not deposited and not published; no terms stated |
 | the benchmark structures, split and labels | **third party, and not covered by either licence above.** `GeneOntology.zip`, [doi:10.5281/zenodo.6622158](https://doi.org/10.5281/zenodo.6622158), CC BY 4.0, packaged from the split and labels of DeepFRI and distributed with GearNet. It is not included here; `REPRODUCE.md` says how to download it |
 | the files here that list benchmark chain identifiers, term names or label counts | derived from that benchmark, so its terms and its attribution apply to them too: `experiment2_grouped_split/frozen/`, the per-term tables, and the chain lists inside `records/` |
 
-## Still to do at public release
+## Where this stands
 
-1. State the terms for the documentation, the experimental records, and the data and weights to
-   be deposited. The Zenodo metadata carries `NOT-YET-STATED` until then.
-2. Make the repository public.
-3. Enable it in Zenodo **before** tagging `v1.0.0`: Zenodo archives only releases made after it is
-   enabled, and a DOI, once minted, cannot be withdrawn.
-4. Add the DOI, the version and the release date to `CITATION.cff` and to `README.md`.
+The licensing is settled and the archive is published. The DOI and the publication date are in
+[`CITATION.cff`](CITATION.cff) and in the README.
+
+What remains is the author's to do: make this repository public. The Zenodo record was deposited
+by hand rather than through the GitHub integration, so a later snapshot means uploading a new
+version to the same concept DOI, not tagging a release here.
