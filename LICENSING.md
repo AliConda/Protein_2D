@@ -22,9 +22,8 @@ deposited and none have stated terms. The benchmark material keeps its own terms
 
 ## Where this stands
 
-The licensing is settled and the archive is published. The DOI and the publication date are in
-[`CITATION.cff`](CITATION.cff) and in the README.
+The licensing is settled, the repository is public and the archive is published. The DOI and the
+publication date are in [`CITATION.cff`](CITATION.cff) and in the README.
 
-What remains is the author's to do: make this repository public. The Zenodo record was deposited
-by hand rather than through the GitHub integration, so a later snapshot means uploading a new
-version to the same concept DOI, not tagging a release here.
+The Zenodo record was deposited by hand rather than through the GitHub integration, so a later
+snapshot means uploading a new version to the same concept DOI, not tagging a release here.
