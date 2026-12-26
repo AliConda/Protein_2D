@@ -1,4 +1,5 @@
-"""figure_experiment2.py - Fig 6: what survives when relatedness is removed.
+"""figure_experiment2.py - Fig 6: the same model on the grouped split, with sequence
+relatedness reduced.
 
 Panel A: the four measured Fmax figures, each beside the frequency baseline of its own
          population, so that only headroom is compared across experiments.

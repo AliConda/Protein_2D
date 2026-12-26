@@ -15,6 +15,12 @@ authors:
     email: "salimiaa@lsbu.ac.uk"
     orcid: "https://orcid.org/0000-0001-7889-8285"
 repository-code: "https://github.com/AliConda/Protein_2D"
+# Reserved on Zenodo for the archived snapshot of this repository. It is registered when that
+# record is published, and does not resolve before then.
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25660503"
+    description: "Zenodo archive of this repository (DOI reserved; resolves once the record is published)."
 license: MIT
 keywords:
   - protein structure

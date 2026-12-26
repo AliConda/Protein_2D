@@ -12,7 +12,7 @@ python code/figures_submission.py         # the seeds-and-cost figure, the 3D co
                                           # figures, all from the recorded logs
 python code/figure_categories.py          # the per-location figure
 python code/figure_test_result.py         # the held-out result and its baseline
-python code/figure_experiment2.py         # what survives when relatedness is removed
+python code/figure_experiment2.py         # the same model on the grouped split
 ```
 
 These read `records/` and write to `figures/`. Add `--results` to the first two to draw your own

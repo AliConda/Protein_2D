@@ -29,8 +29,11 @@ and only headroom over each split's own baseline is comparable between them.
 
 Experiment 2 rebuilds the split so that no evaluation chain reaches 30% sequence identity to any
 training chain, around 90% having no detectable alignment at all, with annotation density matched
-across splits. Both experiments' validation sets are density-matched to their training sets, and
-the principal methodological difference between those two rows is how the split was built:
+across splits. Both experiments' validation sets turn out to be density-matched to their
+training sets: Experiment 1 at 5.21 labels per labelled chain against 5.24, measured afterwards
+rather than designed, and Experiment 2 at 6.59 against 6.62, by construction. Experiment 1's test
+set is not, at 11.71. The principal methodological difference between those two rows is how the
+split was built:
 Experiment 2 controls sequence-family relatedness and matches annotation density, while other
 characteristics of the two sets are neither controlled nor measured here. The margin over base
 rates is about five times smaller on the grouped split, which is not attributed to grouping alone.
@@ -94,7 +97,7 @@ The analysis and figure scripts, and `check_records.py`, need only NumPy, pandas
 
 ## Honest notes
 
-- **No path is hard-coded.** `code/research_paths.py` resolves the project root from
+- **No path is hard-coded in the code.** `code/research_paths.py` resolves the project root from
   `PROTEIN_RESEARCH_ROOT`, or by finding the `data/` folder the repository ships with, so a plain
   clone works unconfigured.
 - `mf_train_nov3d.py` carries the whole depth-map pipeline, every variant behind a flag, and is
@@ -104,8 +107,10 @@ The analysis and figure scripts, and `check_records.py`, need only NumPy, pandas
   order but not the last decimal.
 - Runs made before 22 December 2026 were unseeded and cannot be reproduced exactly. They are in
   `records/` and in `tables/table4_all_training_runs.csv`, reported as single unseeded runs.
-- The documents in `docs/records/` are verbatim historical records, kept as written on the day,
-  including the absolute paths and working folder names of the original machine.
+- The documents in `docs/records/` and the `settings.json` files in `records/` are verbatim
+  historical records, kept as written on the day, including the absolute paths and working folder
+  names of the original machine. Fifteen `settings.json` files therefore still name
+  `F:\Protein Research`: that is what those runs were given, and it is left as recorded.
 
 ## Data and licence
 
@@ -120,3 +125,7 @@ go with the paper. No licence has been stated yet for the written documentation 
 experimental records. Files that list benchmark chain identifiers, term names or label counts are
 derived from the benchmark above and keep its terms. [LICENSING.md](LICENSING.md) sets this out
 material by material; authorship and citation are in [CITATION.cff](CITATION.cff).
+
+A snapshot of this repository is deposited on Zenodo under the reserved DOI
+`10.5281/zenodo.25660503`. The DOI is registered when that record is published and does not
+resolve before then; `CITATION.cff` carries it with the same caveat.

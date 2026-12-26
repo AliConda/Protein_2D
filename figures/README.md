@@ -16,7 +16,7 @@ files.
 | **Fig 3** | `Fig4_per_location` | which cellular locations are predicted and which are not | `code/figure_categories.py` |
 | **Fig 4** | `Fig3_3d_control` | the 3D control staying at base rates at 1,000 chains | `code/figures_submission.py --only 3` |
 | Fig 5 | `Fig5_test_result` | the held-out result against its baseline, and why that baseline is not a constant | `code/figure_test_result.py` |
-| Fig 6 | `Fig6_experiment2` | what survives when relatedness is removed | `code/figure_experiment2.py` |
+| Fig 6 | `Fig6_experiment2` | the same model on the grouped split, with sequence relatedness reduced | `code/figure_experiment2.py` |
 | S1 Fig | `S6_Fig_voxel_grid` | an example occupancy grid (needs the built voxel grids) | `code/figures_submission.py --only S6` |
 | not submitted | `S1_Fig_lr_sweeps`, `S2_Fig_overfit_8_proteins`, `S3_Fig_short_validation`, `S4_Fig_escape_attempt`, `S5_Fig_voided_pilot` | learning-rate sweeps, the overfit test on eight proteins, the short validation runs, the escape attempt, the voided pilot | `code/figures_submission.py` |
 
