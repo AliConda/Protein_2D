@@ -22,7 +22,9 @@ files.
 
 The supporting information was renumbered late: the occupancy grid is the only supporting figure
 in the submission, as S1 Fig. The other five are kept here because the text and the appendices
-refer to the measurements they draw.
+refer to the measurements they draw. `code/prepare_submission_figures.py` follows that numbering
+and writes those five into a `not_submitted/` subfolder, so that none of them can land beside a
+submitted file or overwrite `S1_Fig.tif`.
 
 Figs 5 and 6 carry their numbers in the script, transcribed from the recorded outputs and
 identical to the tables, so they redraw with no data at all. The rest read `records/`; pass

@@ -5,7 +5,8 @@ PLOS ONE requires, for main-article figures:
   width 789-2250 px at 300 dpi (2.63-7.5 in); height at most 2625 px (8.75 in); under 10 MB;
   file named to match the label, e.g. Fig1.tif.
 Supporting-information figures are published as provided and are not held to this, but the same
-conversion is applied to them for consistency.
+conversion is applied to them for consistency. Only one supporting figure is submitted, the
+occupancy grid, as S1 Fig.
 
 This script never redraws. It flattens each rendered TIFF onto white, drops the alpha channel,
 re-saves with LZW under the required name, and checks every limit, reporting a PASS or FAIL line
@@ -19,9 +20,16 @@ DPI = 600
 MAIN = {"Fig1_representation_154L_A": "Fig1", "Fig2_seeds_and_cost": "Fig2",
         "Fig4_per_location": "Fig3", "Fig3_3d_control": "Fig4",
         "Fig5_test_result": "Fig5", "Fig6_experiment2": "Fig6"}
-SI = {"S1_Fig_lr_sweeps": "S1_Fig", "S2_Fig_overfit_8_proteins": "S2_Fig",
-      "S3_Fig_short_validation": "S3_Fig", "S4_Fig_escape_attempt": "S4_Fig",
-      "S5_Fig_voided_pilot": "S5_Fig", "S6_Fig_voxel_grid": "S6_Fig"}
+# The supporting information was renumbered late: the occupancy grid is the only supporting
+# figure in the submission, and it is S1 Fig. The five figures below it were cut, and are
+# converted into a not_submitted/ subfolder so that nothing can land beside a submitted file.
+# Mapping any of them to S1_Fig again would overwrite the occupancy grid.
+SI = {"S6_Fig_voxel_grid": "S1_Fig"}
+CUT = {"S1_Fig_lr_sweeps": "S1_Fig_lr_sweeps",
+       "S2_Fig_overfit_8_proteins": "S2_Fig_overfit_8_proteins",
+       "S3_Fig_short_validation": "S3_Fig_short_validation",
+       "S4_Fig_escape_attempt": "S4_Fig_escape_attempt",
+       "S5_Fig_voided_pilot": "S5_Fig_voided_pilot"}
 MIN_W_IN, MAX_W_IN, MAX_H_IN, MAX_MB = 2.63, 7.5, 8.75, 10.0
 
 
@@ -58,6 +66,13 @@ def main(src_dir: Path, out_dir: Path) -> int:
     print("Supporting information figures:")
     for stem, name in SI.items():
         convert(src_dir / f"{stem}.tiff", out_dir / f"{name}.tif", False)
+    cut_dir = out_dir / "not_submitted"
+    cut_dir.mkdir(parents=True, exist_ok=True)
+    print("Figures cut from the submission, kept for the record:")
+    for stem, name in CUT.items():
+        src = src_dir / f"{stem}.tiff"
+        if src.exists():
+            convert(src, cut_dir / f"{name}.tif", False)
     print("\nall main figures pass" if ok else "\nSOME MAIN FIGURES FAIL - fix before submitting")
     return 0 if ok else 1
 
