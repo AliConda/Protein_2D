@@ -17,6 +17,9 @@ them; tables 8–12 are the scored outputs of the two test passes and the per-te
 | `table10_term_level_test.csv`, `table11_term_level_top.csv` | term-level average precision against each term's own prevalence, on the test chains |
 | `table12_experiment2.csv` | Experiment 2, validation and test, five seeds each, with the baselines frozen before training and each seed's margin |
 
+`table12` records Experiment 2's validation frequency baseline as 0.26205, the value in each
+run's `status.json` and `training_log.csv`; the paper rounds it to 0.2620.
+
 A number from Experiment 1 is never averaged with one from Experiment 2: their baselines differ,
 and only headroom over each split's own baseline is comparable. No published number is set beside
 an Experiment 2 figure, because no published method was evaluated on that split.

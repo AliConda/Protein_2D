@@ -21,6 +21,6 @@ ESM-GearNet (as tabulated by SaProt),sequence + structure,,0.507,DeepFRI 95% spl
 SaProt-GearNet,sequence + structure,,0.508,DeepFRI 95% split,TEST,EXTERNAL - SaProt paper's table; verified 2026-12-23
 ProteinINR (surface added to ESM-GearNet),"sequence, structure, surface",0.683,0.504,DeepFRI 95% split,TEST,EXTERNAL - ProteinINR (ICLR 2024); its own baseline 0.687 MF / 0.494 CC - a slight loss on MF and +0.010 on CC
 "this work: six depth maps, 5 seeds",six 2D depth maps,,0.3358 +- 0.0058,DeepFRI 95% split,VALIDATION (test result in table 8),"this work, table 1"
-"this work: six depth maps, molecular function, run 1",six 2D depth maps,0.2430,,DeepFRI 95% split,"TEST (scored once, 2026-12-15)","this work, results/mf_nov3d_run1/test_fmax.csv"
-no-skill floor: every term at its training frequency,none,0.15,0.2495,DeepFRI 95% split,VALIDATION,"this work, measured"
-random scores,none,0.02,0.0321,DeepFRI 95% split,VALIDATION,"this work, measured"
+"this work: six depth maps, molecular function, run 1",six 2D depth maps,0.2430,,DeepFRI 95% split,"TEST (scored once, 2026-12-15)","this work, records/mf_nov3d_run1/test_fmax.csv"
+frequency baseline: every term at its training frequency,none,0.15,0.2495,DeepFRI 95% split,VALIDATION,"this work, measured"
+random scores,none,0.02,0.0323,DeepFRI 95% split,VALIDATION,"this work, measured with the evaluation script's fixed seed 0; an earlier pass of the same procedure gave 0.0321"

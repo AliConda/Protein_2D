@@ -29,8 +29,12 @@ identical to the tables, so they redraw with no data at all. The rest read `reco
 `--results` to draw your own runs instead. Colour convention throughout: blue is the six depth
 maps, red is the 1 Å voxel grid and the baselines.
 
-Two notes on redrawing. The scripts set Liberation Sans, metrically Arial, to meet the journal's
-8 pt minimum; without that font installed matplotlib falls back silently and the text metrics
-shift a little. And Fig 6's validation baseline is 0.26205 in the script where the shipped PNG
+Three notes on redrawing. The scripts set Liberation Sans, metrically Arial, to meet the
+journal's 8 pt minimum; without that font installed matplotlib falls back silently and the text
+metrics shift a little. Fig 6's validation baseline is 0.26205 in the script where the shipped PNG
 was drawn with 0.2621, the same number rounded: on panel A that is a bar height difference of
-5 × 10⁻⁵ of an Fmax axis, well under one pixel, and both print as 0.262.
+5 × 10⁻⁵ of an Fmax axis, well under one pixel, and both print as 0.262. And **`Fig5_test_result`
+here is the 23 December render, which is the image the submitted figure was made from, so it
+predates the 8 pt change to its script**; redrawing it now gives the same figure with larger text,
+not the shipped one. Every figure's numbers come from the records or from constants transcribed
+from them, so none of this touches a value.

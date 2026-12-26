@@ -1,7 +1,7 @@
 # Six-view depth maps of protein structure
 
-Code and experimental records for the study **"To What Extent Does Protein Geometry Alone Encode
-Information Relevant to Biological Function?"** (manuscript in preparation).
+Code and experimental records for the study **"To what extent does protein geometry alone encode
+information relevant to biological function?"** (manuscript in preparation).
 
 A protein chain is centred, rotated onto its principal axes and placed in a 192 Å cube. Rays are
 cast inwards from each of the six faces, and every pixel records how far its ray travelled before
@@ -105,5 +105,9 @@ CC BY 4.0, packaged from the split and labels of DeepFRI (Gligorijević et al., 
 Communications* 12:3168, 2021) and distributed with GearNet (arXiv:2203.06125). Cite those rather
 than this repository for the data.
 
-**There is no `LICENSE` file and no licence has been granted for the code.** See
-[LICENSING.md](LICENSING.md); authorship and citation are in [CITATION.cff](CITATION.cff).
+**The code is released under the MIT Licence** ([`LICENSE`](LICENSE)); **the paper is CC BY 4.0**,
+the licence PLOS ONE publishes under. The figures and tables here are the paper's own, so they go
+with the paper, as do the documentation and the experimental records. Files that list benchmark
+chain identifiers, term names or label counts are derived from the benchmark above and keep its
+terms. [LICENSING.md](LICENSING.md) sets this out material by material; authorship and citation
+are in [CITATION.cff](CITATION.cff).
