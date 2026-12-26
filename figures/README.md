@@ -35,8 +35,15 @@ Three notes on redrawing. The scripts set Liberation Sans, metrically Arial, to 
 journal's 8 pt minimum; without that font installed matplotlib falls back silently and the text
 metrics shift a little. Fig 6's validation baseline is 0.26205 in the script where the shipped PNG
 was drawn with 0.2621, the same number rounded: on panel A that is a bar height difference of
-5 × 10⁻⁵ of an Fmax axis, well under one pixel, and both print as 0.262. And **`Fig5_test_result`
-here is the 23 December render, which is the image the submitted figure was made from, so it
-predates the 8 pt change to its script**; redrawing it now gives the same figure with larger text,
-not the shipped one. Every figure's numbers come from the records or from constants transcribed
+5 × 10⁻⁵ of an Fmax axis, well under one pixel, and both print as 0.262. Every figure's numbers come from the records or from constants transcribed
 from them, so none of this touches a value.
+
+**Fig 5 was replaced on 26 December 2026**, on the author's decision, with the 8 pt render its
+script now produces; the submitted figure was replaced with the same image, so the two still
+match. The render it replaced is kept at `superseded/Fig5_test_result_2026-12-23.png`. It was
+drawn from the same script before the 24 December typography pass, so its text sits at 6.5 to
+7 pt, below the journal's minimum. The two differ in text size, in the canvas that size forces
+(4277 x 3540 against 4031 x 3512) and, because larger labels need more room, in how many axis
+ticks matplotlib chose: panel A now steps 0.025 from 0.200 rather than 0.02 from 0.20, and panel C
+steps 0.05 rather than 0.025. No plotted value, annotation or legend entry differs, and the
+script's data block is byte-identical across the change.
