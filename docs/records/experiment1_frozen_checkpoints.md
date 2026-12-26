@@ -64,6 +64,16 @@ This is floating-point non-determinism, not a loading fault, for four reasons.
    that appears in the manuscript: the mean is 0.3358 either way, and the standard deviation is
    0.0058 either way.
 
+**Clarification added 2026-12-26, the original text above left as written.** The last sentence of
+point 4 is wrong at the fourth decimal, and the rehearsal table further down this file is right.
+The re-scored values average 0.33574 and the registered values 0.33570, so both round to 0.3357,
+not 0.3358. The reported 0.3358 is the mean of the five training-log values rounded to four
+decimals first (0.33576), which is the convention used throughout and the one the manuscript
+follows. What point 4 was arguing still holds: a difference of 10^-4 in a single seed is 2% of the
+seed-to-seed standard deviation, and the standard deviation is 0.0058 on both the training-log and
+the registered values. No reported number changes; only this paragraph's claim about them is
+corrected.
+
 **Reported values.** The manuscript uses the values recorded during training, because those are
 the numbers the stopping rule actually selected on: 0.3291, 0.3443, 0.3334, 0.3337, 0.3383,
 mean 0.3358, sd 0.0058. The re-scored values are kept in

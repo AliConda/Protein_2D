@@ -1,5 +1,15 @@
 # Final test-set evaluation protocol
 
+> **Status note, added 2026-12-26. The evaluation described below has been carried out and must
+> not be repeated.** The chronology is: the molecular-function test pass of 15 December 2026 came
+> first, before this protocol existed, and is the reading referred to in the paragraph below. This
+> protocol was then written and signed for the cellular-component evaluation, which was carried
+> out once on 23 December 2026; its outputs are in `records/cc_test_final/` and its result is
+> reported in the paper as 0.2785 +- 0.0184. Everything from here down is the instruction exactly
+> as it was written beforehand, in the future tense of that moment, and is kept as the evidence of
+> what was fixed in advance. It is not a pending instruction: **the test set is not to be read
+> again.**
+
 **Written before the test set is touched, and not to be departed from afterwards. The test set
 has been read exactly once in this project (molecular-function run 1, 2026-12-15). Nothing below
 runs until Amir says so in writing.**

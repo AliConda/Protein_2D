@@ -29,10 +29,13 @@ and only headroom over each split's own baseline is comparable between them.
 
 Experiment 2 rebuilds the split so that no evaluation chain reaches 30% sequence identity to any
 training chain, around 90% having no detectable alignment at all, with annotation density matched
-across splits. Both experiments' validation sets are density-matched to their training sets, so
-between those two rows the variable is the grouping: the margin over base rates falls by a factor
-of about five once relatedness is removed. The runs fit the training data in both cases (training
-Fmax 0.49–0.67 in Experiment 2), so this is failure to transfer rather than failure to learn.
+across splits. Both experiments' validation sets are density-matched to their training sets, and
+the principal methodological difference between those two rows is how the split was built:
+Experiment 2 controls sequence-family relatedness and matches annotation density, while other
+characteristics of the two sets are neither controlled nor measured here. The margin over base
+rates is about five times smaller on the grouped split, which is not attributed to grouping alone.
+The runs fit the training data in both cases (training Fmax 0.49–0.67 in Experiment 2), so this
+is failure to transfer rather than failure to learn.
 
 Against a matched 3D ResNet-18 on 1 Å occupancy grids of the same chains, the depth maps trained
 11.4× faster per epoch, in 4.7× less GPU memory, with 14.9× faster inference at batch 8 (one
@@ -40,6 +43,12 @@ laptop GPU, two implementations; `tables/table2_computational_cost.csv` carries 
 qualifications). That voxel network stayed at base rates at 1,000 and 11,300 training chains
 across four learning rates while the same code fitted 8 and 100 chains, which is reported as a
 failure of this configuration and not of 3D convolutional networks.
+
+Each five-seed mean is the mean of the per-seed values as they are reported, rounded to four
+decimals, which is the convention `code/collect_seeds.py` has used throughout and the convention
+the paper follows: Experiment 1's validation seeds 0.3291, 0.3443, 0.3334, 0.3337 and 0.3383
+average 0.33576, which is 0.3358. Averaging the unrounded per-epoch logs instead gives 0.33574.
+The reported values are the rounded-seed ones, here and in the paper.
 
 `python code/check_records.py` recomputes every number above from the logs in `records/`. It needs
 no GPU and no download.
